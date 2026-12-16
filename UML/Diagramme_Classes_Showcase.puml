@@ -1,0 +1,141 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+class Utilisateur {
+    - id : int
+    - nom : String
+    - prenom : String
+    - email : String
+    - motDePasse : String
+
+    + seConnecter()
+    + seDeconnecter()
+    + modifierProfil()
+}
+
+class Etudiant {
+    - programme : String
+    - bio : String
+
+    + soumettreProjet()
+    + modifierProjet()
+    + gererPortfolio()
+}
+
+class Professeur {
+    - departement : String
+
+    + evaluerProjet()
+    + commenterProjet()
+    + validerProjet()
+    + refuserProjet()
+}
+
+class Employeur {
+    - entreprise : String
+    - poste : String
+
+    + consulterPortfolio()
+    + rechercherEtudiant()
+}
+
+class Portfolio {
+    - description : String
+    - photoProfil : String
+    - dateCreation : Date
+
+    + afficherPortfolio()
+    + ajouterProjet()
+    + supprimerProjet()
+}
+
+class Projet {
+    - titre : String
+    - description : String
+    - dateSoumission : Date
+    - statut : String
+    - githubUrl : String
+
+    + creerProjet()
+    + modifierProjet()
+    + supprimerProjet()
+    + publierProjet()
+}
+
+class Evaluation {
+    - note : double
+    - commentaire : String
+    - dateEvaluation : Date
+
+    + attribuerNote()
+    + ajouterCommentaire()
+    + validerProjet()
+    + refuserProjet()
+}
+
+class Fichier {
+    - nom : String
+    - type : String
+    - url : String
+    - taille : double
+
+    + televerser()
+    + telecharger()
+    + supprimer()
+}
+
+class Notification {
+    - message : String
+    - dateEnvoi : Date
+    - lu : Boolean
+
+    + envoyer()
+    + marquerCommeLue()
+}
+
+class Competence {
+    - nom : String
+
+    + ajouter()
+    + modifier()
+}
+
+' ============================
+' HERITAGE
+' ============================
+
+Utilisateur <|-- Etudiant
+Utilisateur <|-- Professeur
+Utilisateur <|-- Employeur
+
+' ============================
+' COMPOSITIONS
+' ============================
+
+Portfolio "1" *-- "0..*" Projet : contient
+
+Projet "1" *-- "0..*" Fichier : contient
+
+' ============================
+' ASSOCIATIONS
+' ============================
+
+Etudiant "1" -- "1" Portfolio : possède
+
+Etudiant "1" -- "0..*" Projet : soumet
+
+Projet "1" -- "0..1" Evaluation : reçoit
+
+Professeur "1" -- "0..*" Projet : évalue
+
+Professeur "1" -- "0..*" Evaluation : effectue
+
+Employeur "0..*" -- "0..*" Portfolio : consulte
+
+Employeur "0..*" -- "0..*" Projet : consulte
+
+Utilisateur "1" -- "0..*" Notification : reçoit
+
+Etudiant "0..*" -- "0..*" Competence : possède
+
+@enduml
