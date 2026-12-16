@@ -112,7 +112,7 @@ Utilisateur <|-- Employeur
 ' COMPOSITIONS
 ' ============================
 
-Portfolio "1" *-- "1..*" Projet : contient
+Portfolio "1" *-- "0..*" Projet : contient
 
 Projet "1" *-- "0..*" Fichier : contient
 
