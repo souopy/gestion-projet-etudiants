@@ -1,24 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "D:\\LA_CITE\\Session3\\Analyse et Conception de Systemes\\UA3\\gestion-projet-etudiants\\ProjetsEtudiants\\src\\ProjetsEtudiants.Domain\\ProjetsEtudiants.Domain.csproj": {}
+    "C:\\Users\\osman\\gestion-projet-etudiants\\src\\ProjetsEtudiants.Domain\\ProjetsEtudiants.Domain.csproj": {}
   },
   "projects": {
-    "D:\\LA_CITE\\Session3\\Analyse et Conception de Systemes\\UA3\\gestion-projet-etudiants\\ProjetsEtudiants\\src\\ProjetsEtudiants.Domain\\ProjetsEtudiants.Domain.csproj": {
+    "C:\\Users\\osman\\gestion-projet-etudiants\\src\\ProjetsEtudiants.Domain\\ProjetsEtudiants.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\LA_CITE\\Session3\\Analyse et Conception de Systemes\\UA3\\gestion-projet-etudiants\\ProjetsEtudiants\\src\\ProjetsEtudiants.Domain\\ProjetsEtudiants.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\osman\\gestion-projet-etudiants\\src\\ProjetsEtudiants.Domain\\ProjetsEtudiants.Domain.csproj",
         "projectName": "ProjetsEtudiants.Domain",
-        "projectPath": "D:\\LA_CITE\\Session3\\Analyse et Conception de Systemes\\UA3\\gestion-projet-etudiants\\ProjetsEtudiants\\src\\ProjetsEtudiants.Domain\\ProjetsEtudiants.Domain.csproj",
-        "packagesPath": "C:\\Users\\souop\\.nuget\\packages\\",
-        "outputPath": "D:\\LA_CITE\\Session3\\Analyse et Conception de Systemes\\UA3\\gestion-projet-etudiants\\ProjetsEtudiants\\src\\ProjetsEtudiants.Domain\\obj\\",
+        "projectPath": "C:\\Users\\osman\\gestion-projet-etudiants\\src\\ProjetsEtudiants.Domain\\ProjetsEtudiants.Domain.csproj",
+        "packagesPath": "C:\\Users\\osman\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\osman\\gestion-projet-etudiants\\src\\ProjetsEtudiants.Domain\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\souop\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Users\\osman\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -45,7 +41,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
@@ -67,7 +63,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
