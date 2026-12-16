@@ -216,3 +216,5 @@ dotnet watch run --project src/ProjetsEtudiants.Web
 ## Auteur
 
 **Yves - Jacob - Osmane - Eliakim - Emmanuel - Marck** — [GitHub](https://github.com/souopy)
+
+Contribution : Emmanuel Nkulu
