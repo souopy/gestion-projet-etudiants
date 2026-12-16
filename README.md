@@ -215,4 +215,6 @@ dotnet watch run --project src/ProjetsEtudiants.Web
 
 ## Auteur
 
-**Yves - Jacob - Osmane - Eliakim - Emmanuel - Marck** — [GitHub](https://github.com/souopy)
+**Yves Sopchewa (souopy/LeSopy) - Jacob Estephan (Jacobestephan) - Osmane Djaidir (Etudiant1234)**
+**Eliakim Banza (Eliakim572) - Emmanuel Nkulu (nkulue432-ai) - Marck-Daweens Jumelle (Daweens)** 
+— [GitHub](https://github.com/souopy)
