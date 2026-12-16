@@ -9,7 +9,7 @@ namespace Osmane
 
             int a = 10;
 
-            console.writeline(a);
+            Console.WriteLine(a);
             
 
 
