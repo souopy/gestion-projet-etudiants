@@ -1,0 +1,13 @@
+C:\Users\osman\gestion-projet-etudiants\src\ProjetsEtudiants.Domain\obj\Debug\net10.0\ProjetsEtudiants.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\osman\gestion-projet-etudiants\src\ProjetsEtudiants.Domain\obj\Debug\net10.0\ProjetsEtudiants.Domain.AssemblyInfoInputs.cache
+C:\Users\osman\gestion-projet-etudiants\src\ProjetsEtudiants.Domain\obj\Debug\net10.0\ProjetsEtudiants.Domain.AssemblyInfo.cs
+C:\Users\osman\gestion-projet-etudiants\src\ProjetsEtudiants.Domain\obj\Debug\net10.0\ProjetsEtudiants.Domain.csproj.CoreCompileInputs.cache
+C:\Users\osman\gestion-projet-etudiants\src\ProjetsEtudiants.Domain\obj\Debug\net10.0\ProjetsEtudiants.Domain.sourcelink.json
+C:\Users\osman\gestion-projet-etudiants\src\ProjetsEtudiants.Domain\bin\Debug\net10.0\ProjetsEtudiants.Domain.deps.json
+C:\Users\osman\gestion-projet-etudiants\src\ProjetsEtudiants.Domain\bin\Debug\net10.0\ProjetsEtudiants.Domain.dll
+C:\Users\osman\gestion-projet-etudiants\src\ProjetsEtudiants.Domain\bin\Debug\net10.0\ProjetsEtudiants.Domain.pdb
+C:\Users\osman\gestion-projet-etudiants\src\ProjetsEtudiants.Domain\obj\Debug\net10.0\ProjetsEtudiants.Domain.dll
+C:\Users\osman\gestion-projet-etudiants\src\ProjetsEtudiants.Domain\obj\Debug\net10.0\refint\ProjetsEtudiants.Domain.dll
+C:\Users\osman\gestion-projet-etudiants\src\ProjetsEtudiants.Domain\obj\Debug\net10.0\ProjetsEtudiants.Domain.pdb
+C:\Users\osman\gestion-projet-etudiants\src\ProjetsEtudiants.Domain\obj\Debug\net10.0\ref\ProjetsEtudiants.Domain.dll
+C:\Users\osman\gestion-projet-etudiants\src\ProjetsEtudiants.Domain\obj\Debug\net10.0\ProjetsE.2F44B03B.Up2Date

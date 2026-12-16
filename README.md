@@ -220,3 +220,6 @@ dotnet watch run --project src/ProjetsEtudiants.Web
 Contribution : Emmanuel Nkulu
 Deuxième contribution d'Emmanuel au projet.
 troisieme contribution d'emmanuel 
+**Yves Sopchewa (souopy/LeSopy) - Jacob Estephan (Jacobestephan) - Osmane Djaidir (Etudiant1234)**
+**Eliakim Banza (Eliakim572) - Emmanuel Nkulu (nkulue432-ai) - Marck-Daweens Jumelle (Daweens)** 
+— [GitHub](https://github.com/souopy)
